@@ -53,8 +53,8 @@ npm run dev
 ### 3. Build the project for production
 npm run build
 
-📬 Future Enhancements
+###📬 Future Enhancements
 
-Integrate backend API for real AI summarization
-Add user authentication and saved summaries
-Improve UI with themes and advanced editing tools
+1. Integrate backend API for real AI summarization
+2. Add user authentication and saved summaries
+3. Improve UI with themes and advanced editing tools
