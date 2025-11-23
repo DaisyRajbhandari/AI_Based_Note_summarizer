@@ -47,10 +47,10 @@ Designed to let users paste or upload content and get concise summaries instantl
 ### 1. Install dependencies
 npm install
 
-2. Run the development server
+### 2. Run the development server
 npm run dev
 
-3. Build the project for production
+### 3. Build the project for production
 npm run build
 
 📬 Future Enhancements
